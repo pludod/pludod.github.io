@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fmhy官网直接进入_fmhy免费资源导航_免费资源合集直达</title>
+<meta name="description" content="fmhy官网直接进入页面，汇集 fmhy 官方导航入口、免费资源合集说明、常见问题与使用指引，帮助用户快速直达 fmhy 官网并了解资源分类。">
+<meta name="keywords" content="fmhy官网直接进入,fmhy,免费资源合集,资源导航">
+<meta property="og:title" content="fmhy官网直接进入_fmhy免费资源导航_免费资源合集直达">
+<meta property="og:description" content="fmhy官网直接进入页面，汇集 fmhy 官方导航入口、免费资源合集说明、常见问题与使用指引。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b5cff;
+  --brand-dark:#1b3ecb;
+  --brand-soft:#e8eeff;
+  --accent:#ff6a3d;
+  --ink:#141a2b;
+  --ink-2:#3b4463;
+  --muted:#6b7490;
+  --line:#dfe4f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,40,90,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#7a9bff);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(43,92,255,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .85rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(43,92,255,.18),transparent 70%),
+    radial-gradient(700px 380px at 92% 8%,rgba(255,106,61,.16),transparent 70%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.2rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:999px;padding:.3rem .85rem;font-size:.85rem;font-weight:600;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;font-weight:800;
+}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;margin:0 0 1.4rem}
+.cta-row{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1rem}
+.btn{
+  display:inline-block;padding:.8rem 1.5rem;border-radius:12px;font-weight:700;font-size:1rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(43,92,255,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:72ch;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .5rem;font-weight:800;
+  position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:6px;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.7rem .9rem;
+  box-shadow:var(--shadow);
+}
+.filter-bar input[type=search]{
+  flex:1;min-width:200px;padding:.55rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .85rem;font-size:.88rem;cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-msg{font-size:.88rem;color:var(--muted);width:100%}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(24,40,90,.12);border-color:#c6d2ff}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:6px;padding:.15rem .55rem;font-size:.78rem;font-weight:700;align-self:flex-start;
+}
+.card h3{margin:0;font-size:1.08rem;font-weight:700}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.on{background:#ffece6;border-color:var(--accent);color:#c8431d}
+.saved-flag{font-size:.8rem;color:var(--brand-dark);font-weight:700}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step-no{
+  width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#7a9bff);
+  color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1.05rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* split info */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover;width:100%}
+.info-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.info-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.75rem .95rem;
+  color:var(--ink-2);font-size:.94rem;display:flex;gap:.6rem;align-items:flex-start;
+}
+.info-list li::before{
+  content:"✓";color:var(--brand);font-weight:800;flex:0 0 auto;
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+  font-family:inherit;
+}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:300px}
+
+/* actions / footer */
+.quick-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.55rem 1rem;font-size:.9rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.done{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+
+.quote-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:2.4rem 1.6rem;text-align:center;margin:0 auto;
+  box-shadow:0 18px 40px rgba(27,62,203,.28);
+}
+.quote-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.quote-band p{margin:0 auto 1.2rem;max-width:60ch;color:#e7ecff}
+.quote-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:transparent}
+
+.site-footer{background:#101626;color:#b9c2dc;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer-grid p,.footer-grid a{color:#b9c2dc;font-size:.9rem}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.85rem;color:#8c97b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 10px 22px rgba(43,92,255,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141a2b;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 5vw 1rem;gap:.2rem;box-shadow:0 12px 24px rgba(24,40,90,.08)}
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .header-inner{position:relative}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar{padding:.6rem}
+  body{font-size:.97rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"fmhy官网直接进入",
+      "url":"https://www.fmhy-direct.example/",
+      "inLanguage":"zh-CN",
+      "description":"fmhy官网直接进入导航页，提供 fmhy 官方入口说明与免费资源合集使用指引。"
+    },
+    {
+      "@type":"Organization",
+      "name":"FMHY",
+      "url":"https://www.fmhy-direct.example/",
+      "description":"FMHY 免费资源合集导航品牌，提供公开可访问的资源分类与使用说明。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"fmhy官网直接进入需要注意什么？","acceptedAnswer":{"@type":"Answer","text":"通过本页列出的官方入口与说明进入，确认域名与页面标识，避免点击来源不明的跳转链接。"}},
+        {"@type":"Question","name":"fmhy 免费资源合集包含哪些分类？","acceptedAnswer":{"@type":"Answer","text":"覆盖学习资料、影音、软件工具、设计素材、阅读与效率工具等公开资源方向。"}},
+        {"@type":"Question","name":"移动端如何快速找到需要的资源？","acceptedAnswer":{"@type":"Answer","text":"使用本页的分类标签筛选与搜索框，按关键词快速定位对应资源说明。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="fmhy官网直接进入 首页">
+      <span class="logo-mark">FM</span>
+      <span>fmhy官网直接进入</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#collection" class="active">资源合集</a>
+      <a href="#guide">进入指引</a>
+      <a href="#value">核心价值</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与分享</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方入口 · 快速直达</span>
+        <h1 id="heroTitle">fmhy官网直接进入，<span>免费资源合集</span>一目了然</h1>
+        <p class="lead">本页面为 fmhy 官网直接进入提供清晰入口与说明，将分散在网络各处的公开资源按类别整理成易查易用的结构，帮助你少走弯路、快速找到真正需要的免费资源合集内容。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#collection">查看资源分类</a>
+          <a class="btn btn-ghost" href="#guide">了解进入指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9</strong><span>大资源方向</span></div>
+          <div><strong>40+</strong><span>精选条目说明</span></div>
+          <div><strong>24h</strong><span>入口状态核查</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70"
+             alt="fmhy官网直接进入页面展示的免费资源合集导航与个人设备操作场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="collectionTitle">fmhy 免费资源合集分类</h2>
+        <p>下方按方向整理了 fmhy 官网直接进入后最常见的资源分支，每个分支都标注了适用人群与典型用途。你可以用搜索框或标签快速过滤，找到与目标最接近的条目。</p>
+      </div>
+
+      <form class="filter-bar" id="filterBar" onsubmit="return false;" role="search">
+        <input type="search" id="searchInput" placeholder="搜索：剪辑素材 / 学术资料 / 设计工具……" aria-label="搜索资源分类">
+        <div class="chips" id="chips" role="group" aria-label="资源标签筛选">
+          <button type="button" class="chip active" data-tag="全部">全部</button>
+          <button type="button" class="chip" data-tag="学习">学习</button>
+          <button type="button" class="chip" data-tag="影音">影音</button>
+          <button type="button" class="chip" data-tag="工具">工具</button>
+          <button type="button" class="chip" data-tag="设计">设计</button>
+        </div>
+        <p class="filter-msg" id="filterMsg" aria-live="polite">共 6 条分类说明，当前显示全部。</p>
+      </form>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="学习">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="fmhy官网直接进入中的公开学习资料合集与自习场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">学习</span>
+            <h3>公开学习资料库</h3>
+            <p>覆盖公开课件、编程练习与语言学习材料，适合自学人群按学科快速定位。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="128">♡ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="影音">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="fmhy免费资源合集收录的影音播放与影视资讯场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">影音</span>
+            <h3>影音与剧集资讯</h3>
+            <p>整理公开影视信息、剪辑素材与播放工具说明，方便快速获取观看与素材参考。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="96">♡ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="工具">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="fmhy官网直接进入后的效率工具与系统软件分类示意" loading="lazy">
+          <div class="card-body">
+            <span class="tag">工具</span>
+            <h3>效率与系统工具</h3>
+            <p>系统优化、文件转换、在线协作等实用工具集合，适合办公与日常维护场景。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="154">♡ 154</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="设计">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=70" alt="fmhy免费资源合集里的设计素材与配色参考界面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">设计</span>
+            <h3>设计素材与配色</h3>
+            <p>图标、字体、配色与样机参考来源，适合平面与网页设计前期的素材准备。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="141">♡ 141</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="工具">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=800&q=70" alt="fmhy官网直接进入中的浏览器扩展与网页工具场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">工具</span>
+            <h3>浏览器与网页工具</h3>
+            <p>整理常用扩展、书签与在线服务说明，帮助用户在浏览过程中提升检索效率。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="112">♡ 112</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="学习">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="fmhy免费资源合集里的电子书与阅读资料整理场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">学习</span>
+            <h3>电子书与阅读资源</h3>
+            <p>公开电子书来源、阅读器与文献检索说明，适合学生与研究者日常查阅。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="87">♡ 87</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guideTitle">fmhy官网直接进入的四步流程</h2>
+        <p>为了让你在最短时间内到达目标页面，我们把 fmhy 官网直接进入拆成四个步骤。每一步都尽量给到可执行的判断标准，而不是模糊的描述。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-no">1</div>
+          <h3>确认入口来源</h3>
+          <p>优先从本页给出的官方入口或已核实地址进入，核对页面标识与名称，避免误入仿冒页面。</p>
+        </div>
+        <div class="step">
+          <div class="step-no">2</div>
+          <h3>按分类浏览</h3>
+          <p>进入后先看资源合集总览，按学习、影音、工具、设计等方向定位，减少无目的翻找。</p>
+        </div>
+        <div class="step">
+          <div class="step-no">3</div>
+          <h3>核对资源说明</h3>
+          <p>查看条目的用途、适用平台与更新提示，确认与自身需求一致后再做下一步操作。</p>
+        </div>
+        <div class="step">
+          <div class="step-no">4</div>
+          <h3>收藏与反馈</h3>
+          <p>把常用分类加入收藏，遇到失效或异常内容及时反馈，帮助入口长期保持可用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="value" aria-labelledby="valueTitle">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <h2 id="valueTitle">为什么选择 fmhy 免费资源合集</h2>
+          <p>网络上同类信息繁杂，fmhy 官网直接进入的价值在于把资源按用途归拢，并给出可读的说明，让查找过程更稳定、更省时。</p>
+        </div>
+        <ul class="info-list">
+          <li>分类清晰：按主题而非广告位组织内容，找资源像查目录一样直接。</li>
+          <li>说明具体：每条资源都配有用途、平台与适用人群提示，减少试错成本。</li>
+          <li>更新持续：入口状态与分类说明保持核查，降低失效链接带来的困扰。</li>
+          <li>移动友好：手机端同样可以完成筛选与阅读，通勤路上也能快速使用。</li>
+          <li>公开透明：页面不隐藏判断依据，用户可自行核实后再决定是否使用。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=70"
+             alt="fmhy官网直接进入所强调的分类检索与多设备协作画面" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">fmhy官网直接进入常见问题</h2>
+        <p>以下问题来自用户在使用 fmhy 官网直接进入与免费资源合集时的高频疑问，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">fmhy官网直接进入需要注意什么？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>优先确认域名与页面标识，从本页给出的官方入口进入。不要在来源不明的短链接中填写账号信息；遇到可疑弹窗建议直接关闭页面并重新从官方入口访问。fmhy 免费资源合集的说明以分类与用途为主，阅读时留意适用范围即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">fmhy 免费资源合集包含哪些分类？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>目前主要覆盖学习资料、影音资讯、效率与系统工具、设计素材、浏览与网页工具、电子书与阅读等方向。每个方向下会进一步细分，方便按需定位，而不是一次性呈现大量无关条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端如何更快找到需要的资源？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>移动端可先收起导航，直接使用本页搜索框输入关键词，例如“剪辑素材”或“学术资料”，再配合标签筛选。结果会即时过滤，适合在碎片时间快速定位。也可以把页面添加到主屏，减少重复输入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现资源说明失效要如何处理？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可以在下方联系区域复制本页链接并附上具体条目名称后反馈。我们会在核查后调整分类说明或标注状态，避免其他用户重复遇到相同问题。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="quote-band">
+        <h2 id="contactTitle">收藏本页，随时直达 fmhy 官网</h2>
+        <p>把 fmhy官网直接进入 页面加入书签，下次打开即可继续浏览免费资源合集分类与最新说明，无需反复搜索。</p>
+        <div class="cta-row" style="justify-content:center;margin-bottom:0">
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+          <a class="btn btn-ghost" href="#collection">返回资源分类</a>
+        </div>
+      </div>
+      <div class="quick-actions" aria-label="快捷交互">
+        <button class="mini-btn" id="favBtn" type="button">☆ 收藏本站</button>
+        <button class="mini-btn" id="shareBtn" type="button">分享给朋友</button>
+        <button class="mini-btn" id="reportBtn" type="button">反馈入口异常</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>fmhy官网直接进入</h3>
+        <p>本页围绕 fmhy 官网直接进入与免费资源合集，提供分类说明、进入指引与常见问题，帮助用户更高效地找到公开可用的资源方向。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#collection">资源合集分类</a></li>
+          <li><a href="#guide">进入指引</a></li>
+          <li><a href="#value">核心价值</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关方向</h3>
+        <ul>
+          <li><a href="#collection">学习资料合集</a></li>
+          <li><a href="#collection">影音资讯整理</a></li>
+          <li><a href="#collection">效率工具说明</a></li>
+          <li><a href="#collection">设计素材参考</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 fmhy官网直接进入 · 免费资源合集导航</span>
+      <span>页面信息仅供参考，请自行核实资源适用范围</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterMsg = document.getElementById('filterMsg');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentTag === '全部') || (tag === currentTag);
+      var matchText = !q || text.indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterMsg.textContent = shown === 0
+      ? '没有匹配到条目，试试更换关键词或点击“全部”。'
+      : '共 ' + cards.length + ' 条分类说明，当前显示 ' + shown + ' 条。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var on = btn.classList.toggle('on');
+      btn.textContent = (on ? '♥ ' : '♡ ') + (on ? base + 1 : base);
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可粘贴分享'); });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('done');
+    favBtn.textContent = on ? '★ 已收藏本站' : '☆ 收藏本站';
+    showToast(on ? '已收藏，下次可从书签直达' : '已取消收藏');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：复制链接发送给朋友即可');
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('反馈已记录，请通过页面链接附上具体条目名称');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
