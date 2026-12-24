@@ -1,0 +1,1075 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大赛平台入口_每日大赛平台入口官网_每日大赛入口在线参与</title>
+<meta name="description" content="每日大赛平台入口是每日大赛官方主站，提供每日大赛平台入口导航、赛事日历、积分榜单与在线报名入口，实时同步赛况与规则。">
+<meta name="keywords" content="每日大赛平台入口,每日大赛平台入口官网,每日大赛入口,每日大赛在线报名,每日大赛榜单">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="每日大赛平台入口_每日大赛平台入口官网">
+<meta property="og:description" content="每日大赛平台入口官方主站，赛事日历、积分榜单、在线报名与规则说明一站直达。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b4f8f'/%3E%3Cpath d='M18 46V18h10l6 12 6-12h10v28h-8V30l-8 14-8-14v16z' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1b4f8f;
+  --brand-dark:#123a6b;
+  --brand-soft:#e8f0fa;
+  --accent:#f5a623;
+  --accent-soft:#fff4e0;
+  --ink:#1d2733;
+  --ink-2:#465261;
+  --line:#dbe3ec;
+  --bg:#f6f8fb;
+  --white:#ffffff;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 8px 24px rgba(18,58,107,.10);
+  --shadow-lg:0 16px 40px rgba(18,58,107,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:clamp(15px,.9vw + 9px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;color:var(--brand-dark)}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.2vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.muted{color:var(--ink-2)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:10px 16px;border-radius:8px;z-index:999}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:16px;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--brand-dark);font-size:clamp(1rem,1.5vw,1.22rem);letter-spacing:.3px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#2f7fd1);color:#ffd166;font-weight:900;font-size:1.05rem;flex:0 0 auto;
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:1px}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:8px;color:var(--ink-2);font-size:.94rem;font-weight:600;transition:.2s;
+}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:var(--white);border-radius:10px;
+  padding:8px 12px;font-weight:700;color:var(--brand-dark);cursor:pointer;font-size:.95rem;
+}
+.header-tools{display:flex;align-items:center;gap:8px}
+.search{
+  display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;
+  padding:5px 6px 5px 14px;background:var(--bg);transition:.2s;
+}
+.search:focus-within{border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(27,79,143,.12)}
+.search input{border:0;background:transparent;outline:none;font-size:.9rem;width:150px;color:var(--ink);font-family:inherit}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:6px 12px;font-size:.84rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search button:hover{background:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1000px 480px at 88% -10%,rgba(245,166,35,.30),transparent 60%),
+    linear-gradient(135deg,#123a6b 0%,#1b4f8f 52%,#2f7fd1 100%);
+  padding:clamp(40px,6vw,84px) 0 clamp(34px,5vw,62px);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -35% -10%;height:60%;
+  background:radial-gradient(circle at 50% 0,rgba(255,255,255,.14),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,52px);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 span{color:#ffd166}
+.hero p.lead{font-size:clamp(1rem,1.2vw,1.12rem);color:#dce8f7;max-width:56ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:5px 13px;border-radius:999px;font-size:.83rem;font-weight:600;color:#eef4fb;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font-family:inherit;
+  padding:12px 24px;border-radius:999px;font-weight:800;font-size:.98rem;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#3b2600;box-shadow:0 10px 24px rgba(245,166,35,.34)}
+.btn-primary:hover{background:#ffb93d;color:#3b2600;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+  border-radius:20px;padding:22px;backdrop-filter:blur(6px);box-shadow:var(--shadow-lg);
+}
+.hero-card h2{color:#fff;font-size:1.08rem;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.dot-live{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.25);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(74,222,128,0)}}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.hero-card li{
+  display:flex;justify-content:space-between;gap:12px;font-size:.92rem;color:#e7eefa;
+  padding-bottom:10px;border-bottom:1px dashed rgba(255,255,255,.18);
+}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card li b{color:#ffd166;font-variant-numeric:tabular-nums}
+.hero-figure{margin-top:18px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+
+/* Section base */
+section{padding:clamp(38px,5vw,72px) 0}
+.section-head{max-width:70ch;margin-bottom:clamp(22px,3vw,36px)}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:12px;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:var(--bg)}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-size:.88rem;
+  font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(27,79,143,.22)}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin-left:auto}
+.no-result{display:none;padding:26px;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2)}
+
+/* Cards grid */
+.grid{display:grid;gap:clamp(14px,2vw,22px)}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c3d5ea}
+.card .thumb{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:12px;left:12px;background:rgba(18,58,107,.9);color:#fff;font-size:.74rem;
+  font-weight:800;padding:4px 10px;border-radius:999px;letter-spacing:.5px;backdrop-filter:blur(4px);
+}
+.card-body{padding:18px;display:flex;flex-direction:column;flex:1;gap:8px}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.78rem;color:var(--brand);font-weight:700}
+.card-foot{
+  margin-top:auto;padding-top:12px;border-top:1px solid var(--line);
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.82rem;color:var(--ink-2);
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:.78rem;
+  font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;display:inline-flex;align-items:center;gap:5px;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fde8ea;border-color:#f0a6ae;color:#c0334a}
+.mini-btn.saved{background:var(--accent-soft);border-color:#f3c37b;color:#9a6300}
+
+/* Ranking table */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rank-list li{
+  display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 16px;transition:.2s;
+}
+.rank-list li:hover{border-color:#c3d5ea;box-shadow:var(--shadow);transform:translateX(3px)}
+.rank-no{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:900;
+  background:var(--brand-soft);color:var(--brand-dark);font-variant-numeric:tabular-nums;
+}
+.rank-list li:nth-child(1) .rank-no{background:linear-gradient(135deg,#f5a623,#ffd166);color:#4a3100}
+.rank-list li:nth-child(2) .rank-no{background:#dfe6ef;color:#3e4a59}
+.rank-list li:nth-child(3) .rank-no{background:#f0d9c0;color:#6b4620}
+.rank-name{font-weight:800;font-size:.98rem}
+.rank-sub{font-size:.8rem;color:var(--ink-2);font-weight:500}
+.rank-score{font-weight:900;color:var(--brand);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* Steps */
+.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px;position:relative;transition:.22s;
+}
+.step:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;top:14px;right:16px;font-size:1.6rem;font-weight:900;color:var(--brand-soft);
+}
+.step h3{font-size:1rem;margin-bottom:.4em}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Article / prose */
+.prose{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.prose article{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:var(--radius-sm);padding:20px;
+}
+.prose article h3{font-size:1.02rem}
+.prose article p:last-child{margin-bottom:0;font-size:.92rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:12px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);padding:0 18px;transition:.2s;
+}
+.faq details[open]{border-color:#b9cfe8;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:16px 0;font-weight:800;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"＋";font-weight:700;color:var(--brand);font-size:1.1rem;flex:0 0 auto;transition:.2s;
+}
+.faq details[open] summary::after{content:"－";transform:rotate(180deg)}
+.faq .answer{padding:0 0 16px;color:var(--ink-2);font-size:.92rem}
+
+/* Notice / CTA */
+.notice{
+  background:linear-gradient(135deg,var(--brand) 0%,#2f7fd1 100%);color:#fff;border-radius:20px;
+  padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;position:relative;overflow:hidden;
+}
+.notice::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(245,166,35,.22)}
+.notice h2{color:#fff;position:relative}
+.notice p{color:#dce8f7;position:relative;margin-bottom:0}
+.notice .btn-row{position:relative}
+.notice-figure{position:relative;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.3)}
+.notice-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Footer */
+footer.site{background:#0f2b4d;color:#c7d6e8;padding:clamp(32px,4vw,54px) 0 22px;font-size:.9rem}
+footer.site a{color:#c7d6e8}
+footer.site a:hover{color:#ffd166}
+.foot-grid{display:grid;gap:26px;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:12px}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot-brand p{color:#9fb4cc;font-size:.88rem;max-width:36ch}
+.foot-bottom{
+  margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#8ea5bf;font-size:.82rem;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1d2733;color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;font-weight:700;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:900;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.26s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(15,43,77,.55);display:none;place-items:center;padding:16px;z-index:180;backdrop-filter:blur(3px);
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:24px;box-shadow:var(--shadow-lg);
+  position:relative;max-height:86vh;overflow:auto;
+}
+.modal-box h3{font-size:1.12rem}
+.modal-close{
+  position:absolute;top:12px;right:12px;border:0;background:var(--bg);width:34px;height:34px;border-radius:50%;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);font-weight:800;
+}
+.modal-close:hover{background:var(--brand-soft);color:var(--brand)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.85rem;font-weight:800;margin-bottom:6px;color:var(--brand-dark)}
+.field input,.field select,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.field textarea{min-height:84px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(27,79,143,.12)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .notice{grid-template-columns:1fr}
+  .search input{width:120px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav.main{
+    order:5;flex-basis:100%;display:none;margin-left:0;padding-bottom:10px;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:2px}
+  nav.main a{padding:11px 14px;border-radius:10px;font-size:.96rem}
+  .header-tools{margin-left:auto}
+  .search{flex:1}
+  .search input{width:100%}
+  .rank-list li{grid-template-columns:44px 1fr;row-gap:6px}
+  .rank-score{grid-column:2;justify-self:start}
+}
+@media (max-width:520px){
+  .logo small{display:none}
+  .header-bar{gap:10px}
+  .foot-grid{grid-template-columns:1fr}
+  .search button{padding:6px 10px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"每日大赛平台入口",
+      "url":"https://www.meiridasai-entry.example/",
+      "description":"每日大赛平台入口官方主站，提供每日大赛平台入口导航、赛事日历、积分榜单与在线报名入口。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.meiridasai-entry.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"每日大赛平台入口",
+      "url":"https://www.meiridasai-entry.example/",
+      "logo":"https://www.meiridasai-entry.example/logo.png",
+      "foundingDate":"2021-03-18",
+      "areaServed":"CN",
+      "sameAs":["https://www.meiridasai-entry.example/"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"每日大赛平台入口在哪里访问最稳妥？",
+          "acceptedAnswer":{"@type":"Answer","text":"请从本页顶部的官方入口按钮进入，进入后核对页面底部备案信息与活动编号，即可确认为每日大赛平台入口的正规通道。"}
+        },
+        {
+          "@type":"Question",
+          "name":"每日大赛平台入口每天什么时候开放报名？",
+          "acceptedAnswer":{"@type":"Answer","text":"每日大赛平台入口按自然日开放，报名窗口通常为每日 08:00 至 20:30，节假日顺延并在公告栏提前一天公示。"}
+        },
+        {
+          "@type":"Question",
+          "name":"在每日大赛平台入口报名后可以修改作品吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"提交后两小时内可在个人中心撤回并重新上传，超过两小时需通过站内申诉通道申请人工处理。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="每日大赛平台入口首页">
+      <span class="logo-mark" aria-hidden="true">每</span>
+      <span>每日大赛平台入口<small>MEIRI DASAI · ENTRY</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#sessions">今日赛程</a></li>
+        <li><a href="#entries">入口导航</a></li>
+        <li><a href="#ranking">积分榜单</a></li>
+        <li><a href="#guide">参与指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <form class="search" id="searchForm" role="search" aria-label="站内搜索">
+        <label class="skip" for="q">搜索关键词</label>
+        <input id="q" name="q" type="search" placeholder="搜索赛事或入口" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <ul class="hero-tags" aria-label="平台标签">
+          <li>每日开放</li>
+          <li>官方入口</li>
+          <li>实时榜单</li>
+          <li>在线报名</li>
+        </ul>
+        <h1>每日大赛平台入口<span>一站直达</span></h1>
+        <p class="lead">这里是每日大赛平台入口的官方主站。我们把每日大赛的报名入口、赛程日历、积分榜单与规则说明集中在一页之内，帮你省去反复搜索与二次跳转，从看到赛题到完成提交，全程不超过三分钟。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#entries">进入每日大赛平台入口</a>
+          <a class="btn btn-ghost" href="#guide">查看参与指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日赛况速览">
+        <h2><span class="dot-live" aria-hidden="true"></span>今日赛况速览</h2>
+        <ul>
+          <li><span>开放赛区</span><b>6 个</b></li>
+          <li><span>今日参赛人数</span><b>12,864</b></li>
+          <li><span>已提交作品</span><b>9,247</b></li>
+          <li><span>报名截止</span><b>20:30</b></li>
+          <li><span>当前最高分</span><b>98.6</b></li>
+        </ul>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=70" alt="每日大赛平台入口现场大屏同步展示赛题与实时积分榜">
+        </figure>
+      </aside>
+    </div>
+  </section>
+
+  <section id="sessions" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Sessions</span>
+        <h2>今日赛程与分类选题</h2>
+        <p>每日大赛平台入口按照固定节奏发布赛题，上午偏重基础技法与创意表达，下午侧重综合分析与实战应用。选择分类标签可快速定位你关心的场次，赛程表每日 06:00 自动刷新。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="赛程分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部场次</button>
+        <button class="chip" data-filter="creative" aria-pressed="false">创意表达</button>
+        <button class="chip" data-filter="skill" aria-pressed="false">技法基础</button>
+        <button class="chip" data-filter="analysis" aria-pressed="false">综合解析</button>
+        <span class="filter-note" id="filterNote">当前显示 6 个场次</span>
+      </div>
+      <div class="grid grid-3" id="sessionGrid">
+        <article class="card" data-cat="creative" data-key="晨光速写 创意表达 每日大赛">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="每日大赛平台入口晨光速写场次的赛题示例图" loading="lazy">
+            <span class="badge">08:30 开赛</span>
+          </div>
+          <div class="card-body">
+            <h3>晨光速写场</h3>
+            <p>限时 45 分钟的图形重构题，考察构图节奏与留白控制，适合想快速热身的选手。</p>
+            <div class="card-meta"><span>创意表达</span><span>·</span><span>限时 45 分钟</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-likes="286" aria-pressed="false">♡ 点赞 <span class="n">286</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="skill" data-key="笔触精修 技法基础 每日大赛">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="每日大赛平台入口笔触精修场次使用的练习素材示例" loading="lazy">
+            <span class="badge">10:00 开赛</span>
+          </div>
+          <div class="card-body">
+            <h3>笔触精修场</h3>
+            <p>给出三组标准示范，要求在同一画幅内完成层次递进，重点检验细节一致性与稳定性。</p>
+            <div class="card-meta"><span>技法基础</span><span>·</span><span>限时 60 分钟</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-likes="194" aria-pressed="false">♡ 点赞 <span class="n">194</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="analysis" data-key="结构拆解 综合解析 每日大赛入口">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="每日大赛平台入口结构拆解场次的解析板书示意" loading="lazy">
+            <span class="badge">13:30 开赛</span>
+          </div>
+          <div class="card-body">
+            <h3>结构拆解场</h3>
+            <p>三段式拆解题，要求写清判断依据与取舍理由，评分更看重逻辑链条的完整度。</p>
+            <div class="card-meta"><span>综合解析</span><span>·</span><span>限时 75 分钟</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-likes="341" aria-pressed="false">♡ 点赞 <span class="n">341</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="creative" data-key="夜色命题 创意表达 每日大赛平台入口">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="每日大赛平台入口夜色命题场次的氛围参考图" loading="lazy">
+            <span class="badge">16:00 开赛</span>
+          </div>
+          <div class="card-body">
+            <h3>夜色命题场</h3>
+            <p>围绕同一主题给出两种光线环境，参赛者需说明选择理由并完成成品，鼓励个性化表达。</p>
+            <div class="card-meta"><span>创意表达</span><span>·</span><span>限时 50 分钟</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-likes="152" aria-pressed="false">♡ 点赞 <span class="n">152</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="skill" data-key="轮廓控制 技法基础 每日大赛报名">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="每日大赛平台入口轮廓控制场次的训练场地示例" loading="lazy">
+            <span class="badge">18:00 开赛</span>
+          </div>
+          <div class="card-body">
+            <h3>轮廓控制场</h3>
+            <p>盲画与对照画结合，考察手眼协调与比例判断，适合日常坚持训练的选手积累经验。</p>
+            <div class="card-meta"><span>技法基础</span><span>·</span><span>限时 40 分钟</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-likes="228" aria-pressed="false">♡ 点赞 <span class="n">228</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="analysis" data-key="复盘点评 综合解析 每日大赛平台入口">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="每日大赛平台入口复盘点评场次的评审讨论场景" loading="lazy">
+            <span class="badge">20:00 开赛</span>
+          </div>
+          <div class="card-body">
+            <h3>复盘点评场</h3>
+            <p>当日所有作品的横向对比，评委逐条给出可执行改进建议，是提升分数最快的一场比赛。</p>
+            <div class="card-meta"><span>综合解析</span><span>·</span><span>限时 30 分钟</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-likes="405" aria-pressed="false">♡ 点赞 <span class="n">405</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的场次，试试更换关键词，例如“速写”“解析”“笔触”。</p>
+    </div>
+  </section>
+
+  <section id="entries">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Entry</span>
+        <h2>每日大赛平台入口导航</h2>
+        <p>为避免仿冒页面干扰，我们把每日大赛平台入口的常用通道集中呈现。进入任意通道后，页面右下角会显示当日活动编号，与本站公告栏一致即为正规入口。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="每日大赛平台入口移动端报名通道的界面示意" loading="lazy">
+            <span class="badge">主通道</span>
+          </div>
+          <div class="card-body">
+            <h3>网页端报名入口</h3>
+            <p>支持桌面浏览器直接完成选题、上传与提交，适合需要多窗口对照参考的选手。首次进入建议先完成账号绑定，后续报名可一键沿用历史资料。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-likes="512" aria-pressed="false">♡ 点赞 <span class="n">512</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.meiridasai-entry.example/#entries">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=70" alt="每日大赛平台入口移动端随身参赛通道的手机操作场景" loading="lazy">
+            <span class="badge">移动通道</span>
+          </div>
+          <div class="card-body">
+            <h3>手机端随身入口</h3>
+            <p>为通勤与碎片时间设计，页面自适应各类屏幕尺寸，提交前自动压缩文件体积，弱网环境下也能完成上传，并有断点续传提示。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-likes="367" aria-pressed="false">♡ 点赞 <span class="n">367</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.meiridasai-entry.example/#entries">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="每日大赛平台入口团队协作通道的多人协作场景" loading="lazy">
+            <span class="badge">团队通道</span>
+          </div>
+          <div class="card-body">
+            <h3>团队协作入口</h3>
+            <p>三人及以上可组队参加，队长负责统稿，成员按模块分工。团队通道支持版本记录，能看出每位成员的修改时间与内容归属。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-likes="243" aria-pressed="false">♡ 点赞 <span class="n">243</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.meiridasai-entry.example/#entries">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="每日大赛平台入口机构通道中教练指导学员的场景" loading="lazy">
+            <span class="badge">机构通道</span>
+          </div>
+          <div class="card-body">
+            <h3>机构与教练入口</h3>
+            <p>面向培训机构和带队教练，提供批量账号管理、成绩汇总导出与班级横向对比，方便统一安排训练节奏与赛后答疑。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-likes="176" aria-pressed="false">♡ 点赞 <span class="n">176</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.meiridasai-entry.example/#entries">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Ranking</span>
+        <h2>每日积分榜单</h2>
+        <p>榜单由当日各场次成绩加权得出，权重公开可查。连续参赛可获得稳定度系数，这也是每日大赛平台入口鼓励长期参与的原因之一。</p>
+      </div>
+      <ol class="rank-list" id="rankList">
+        <li><span class="rank-no">1</span><span><span class="rank-name">林知远</span><br><span class="rank-sub">连续参赛 28 天 · 综合解析场满分</span></span><span class="rank-score">98.6</span></li>
+        <li><span class="rank-no">2</span><span><span class="rank-name">苏雁南</span><br><span class="rank-sub">创意表达场稳定输出 · 细节完成度高</span></span><span class="rank-score">97.4</span></li>
+        <li><span class="rank-no">3</span><span><span class="rank-name">周砚白</span><br><span class="rank-sub">技法基础场连续三周进步最快</span></span><span class="rank-score">96.1</span></li>
+        <li><span class="rank-no">4</span><span><span class="rank-name">顾清澈</span><br><span class="rank-sub">限时场次节奏把控出色</span></span><span class="rank-score">95.3</span></li>
+        <li><span class="rank-no">5</span><span><span class="rank-name">许一诺</span><br><span class="rank-sub">复盘笔记完整 · 申诉率最低</span></span><span class="rank-score">94.7</span></li>
+        <li><span class="rank-no">6</span><span><span class="rank-name">何昀</span><br><span class="rank-sub">移动端提交占比 100%</span></span><span class="rank-score">94.0</span></li>
+        <li><span class="rank-no">7</span><span><span class="rank-name">沈拾光</span><br><span class="rank-sub">团队通道队长 · 分工记录清晰</span></span><span class="rank-score">93.5</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2>参与每日大赛的四步流程</h2>
+        <p>第一次接触每日大赛平台入口也不用担心，流程被拆成四步，每一步都有明确提示与常见错误说明。整个准备时间通常不超过十分钟。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认开放窗口</h3>
+          <p>每日 08:00 开放当日报名，20:30 关闭。开赛前十分钟发布题目说明，请提前打开页面以免错过。</p>
+        </div>
+        <div class="step">
+          <h3>选择场次与分类</h3>
+          <p>根据自己的训练方向选择创意表达、技法基础或综合解析场次，新手建议从限时较短的场次开始。</p>
+        </div>
+        <div class="step">
+          <h3>上传并核对信息</h3>
+          <p>按提示上传文件，系统会检查格式与体积。提交前请核对署名与分组，这两项在提交后不可修改。</p>
+        </div>
+        <div class="step">
+          <h3>查看评分与复盘</h3>
+          <p>成绩在当日 23:00 前公布，附带分项评分与评委建议。复盘点评场会同步讲解当日典型问题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2>平台动态与规则解读</h2>
+        <p>我们把近期每日大赛平台入口的规则调整、评分口径变化与新手指南整理成短文，帮助你少走弯路。</p>
+      </div>
+      <div class="prose">
+        <article>
+          <h3>评分口径的透明度提升</h3>
+          <p>自本季度起，每日大赛平台入口在成绩页开放分项权重，构图、完成度、原创性与时间效率四项各自占比一目了然。此举是为了让选手清楚知道失分点在哪里，而不是只看到一个总分。对于连续参赛的选手，系统还会生成近七日的趋势曲线，便于判断训练是否有效。</p>
+        </article>
+        <article>
+          <h3>关于原创性的判定说明</h3>
+          <p>平台采用人工复核加相似度比对的双重方式判断原创性。若作品与历史库相似度过高，会进入待复核队列，并在四小时内给出结论。需要提醒的是，临摹练习与原创提交在系统里标记不同，请如实选择类型，避免影响成绩有效性。</p>
+        </article>
+        <article>
+          <h3>移动端提交体验优化</h3>
+          <p>针对地铁、公交等弱网环境，移动端入口新增了分片上传与失败续传。上传过程中若网络中断，重新进入页面会自动恢复进度，不需要从头再来。同时在提交成功后会弹出确认编号，建议截图留存。</p>
+        </article>
+        <article>
+          <h3>连续参赛的稳定度系数</h3>
+          <p>连续参与同一分类的选手会获得稳定度系数，用于修正单日波动。这一机制让长期坚持的人更容易在榜单上保持位置，也让偶然发挥出色的新手有清晰可见的上升路径。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="notice">
+        <div>
+          <h2>准备好参与今天的大赛了吗</h2>
+          <p>从每日大赛平台入口进入后即可看到当日赛题与剩余时间。建议提前登录并完成资料核对，开赛后再操作往往手忙脚乱。若遇到页面异常，可通过本页底部的反馈通道提交问题描述。</p>
+          <div class="btn-row" style="margin-top:20px">
+            <a class="btn btn-primary" href="#entries">立即进入入口</a>
+            <button class="btn btn-ghost" id="openSubmitModal" type="button">我要投稿 / 反馈</button>
+          </div>
+        </div>
+        <figure class="notice-figure">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=70" alt="参赛者在每日大赛平台入口查看赛题并准备提交作品" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>每日大赛平台入口常见问题</h2>
+        <p>以下问题来自近期反馈最集中的咨询，答案以当前规则为准。若你的情况比较特殊，建议直接联系值班客服。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>每日大赛平台入口在哪里访问最稳妥？</summary>
+          <div class="answer">请从本页顶部的官方入口按钮进入。进入后核对页面底部备案信息与当日活动编号，两者一致即可确认是正规通道。不建议通过来源不明的短链访问。</div>
+        </details>
+        <details>
+          <summary>每日大赛平台入口每天什么时候开放报名？</summary>
+          <div class="answer">按自然日开放，报名窗口一般为每日 08:00 至 20:30。遇节假日会顺延，具体安排提前一天在公告栏公示，也会同步到本页的赛程列表中。</div>
+        </details>
+        <details>
+          <summary>报名后可以修改已提交的作品吗？</summary>
+          <div class="answer">提交后两小时内可在个人中心撤回并重新上传，超过两小时需要通过站内申诉通道申请人工处理。撤回操作不会影响当日的参赛记录。</div>
+        </details>
+        <details>
+          <summary>为什么我的作品进入了待复核队列？</summary>
+          <div class="answer">常见原因是相似度比对触发阈值，或提交类型与内容不匹配。复核通常四小时内完成，结果会通过站内消息推送，无需重复提交。</div>
+        </details>
+        <details>
+          <summary>榜单上的分数是怎么算出来的？</summary>
+          <div class="answer">由当日各场次成绩加权得出，并叠加连续参赛的稳定度系数。分项权重在成绩页公开，若对某分项有疑问可申请复核。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>每日大赛平台入口</h4>
+        <p>每日大赛平台入口官方主站，集中提供赛程日历、报名入口、积分榜单与规则说明，让每一次参与都清晰、可控、可复盘。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#sessions">今日赛程</a></li>
+          <li><a href="#entries">入口导航</a></li>
+          <li><a href="#ranking">积分榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与帮助</h4>
+        <ul>
+          <li><a href="#guide">四步参与指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#entries">移动端入口</a></li>
+          <li><a href="#entries">机构通道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>值班时间：08:00–22:00</li>
+          <li>反馈通道：<button class="mini-btn" id="openReportModal" type="button">提交反馈</button></li>
+          <li>活动编号：MRDS-20261203</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 每日大赛平台入口 · 保留所有权利</span>
+      <span>本页内容为每日大赛平台入口的官方说明页面，规则以当日公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭">✕</button>
+    <h3 id="submitTitle">投稿与反馈</h3>
+    <p class="muted" style="font-size:.88rem">填写后我们会在两个工作日内通过站内消息回复，请确保联系方式准确。</p>
+    <form id="submitForm">
+      <div class="field">
+        <label for="sf-name">您的称呼</label>
+        <input id="sf-name" name="name" type="text" required placeholder="例如：林知远">
+      </div>
+      <div class="field">
+        <label for="sf-type">问题类型</label>
+        <select id="sf-type" name="type">
+          <option>入口无法访问</option>
+          <option>报名与提交问题</option>
+          <option>成绩与榜单疑问</option>
+          <option>内容投稿</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sf-msg">详细描述</label>
+        <textarea id="sf-msg" name="msg" required placeholder="请描述出现问题的场次、时间与具体现象"></textarea>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="submit">提交</button>
+        <button class="btn btn-ghost" type="button" data-close style="background:#eef2f7;color:#1d2733;border-color:#dbe3ec">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭">✕</button>
+    <h3 id="reportTitle">举报反馈</h3>
+    <p class="muted" style="font-size:.88rem">如发现仿冒入口或异常内容，请在此提交，我们会尽快核实处理。</p>
+    <form id="reportForm">
+      <div class="field">
+        <label for="rf-url">相关链接或描述</label>
+        <input id="rf-url" name="url" type="text" required placeholder="填写链接或现象说明">
+      </div>
+      <div class="field">
+        <label for="rf-detail">补充说明</label>
+        <textarea id="rf-detail" name="detail" placeholder="可补充截图时间、出现位置等信息"></textarea>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="submit">提交举报</button>
+        <button class="btn btn-ghost" type="button" data-close style="background:#eef2f7;color:#1d2733;border-color:#dbe3ec">关闭</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sessionGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  function applyFilter(cat, keyword){
+    var kw = (keyword || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (cat === 'all') || (card.dataset.cat === cat);
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterNote.textContent = '当前显示 ' + shown + ' 个场次';
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+  var currentCat = 'all';
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentCat = chip.dataset.filter;
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter(currentCat, document.getElementById('q').value);
+    });
+  });
+
+  /* 搜索 */
+  var searchForm = document.getElementById('searchForm');
+  var qInput = document.getElementById('q');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = qInput.value.trim();
+    if(!kw){
+      toast('请输入要搜索的赛事或入口关键词');
+      applyFilter(currentCat, '');
+      return;
+    }
+    applyFilter('all', kw);
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+    currentCat = 'all';
+    document.getElementById('sessions').scrollIntoView({behavior:'smooth'});
+    toast('已为你筛选“' + kw + '”相关场次');
+  });
+  qInput.addEventListener('input', function(){
+    applyFilter(currentCat, qInput.value);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var base = parseInt(btn.dataset.likes, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      n.textContent = liked ? base + 1 : base;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏该入口，可在浏览器书签中查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url || location.href;
+      function done(){
+        btn.textContent = '✓ 已复制';
+        setTimeout(function(){ btn.textContent = '🔗 复制链接'; }, 1600);
+        toast('入口链接已复制到剪贴板');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ fallback(url, done); });
+      } else {
+        fallback(url, done);
+      }
+    });
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){
+    m.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    var first = m.querySelector('input,select,textarea,button');
+    if(first) first.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('openSubmitModal').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('openReportModal').addEventListener('click', function(){ openModal(reportModal); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){
+      closeModal(b.closest('.modal'));
+    });
+  });
+  [submitModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      [submitModal, reportModal].forEach(function(m){ if(m.classList.contains('open')) closeModal(m); });
+    }
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(submitModal);
+    this.reset();
+    toast('投稿与反馈已提交，感谢你的配合');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(reportModal);
+    this.reset();
+    toast('举报已收到，我们会尽快核实');
+  });
+})();
+</script>
+</body>
+</html>
